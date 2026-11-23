@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>许为浩</title>
+<style>
+  :root {
+    --text: #2c2c2c;
+    --muted: #6b6b6b;
+    --link: #1a73b8;
+    --line: #e7e7e7;
+    --bg: #fff;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0;
+    color: var(--text);
+    background: var(--bg);
+    font: 16.5px/1.75 "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .mast {
+    border-bottom: 1px solid var(--line);
+  }
+  .mast-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 14px 28px;
+    color: #555;
+    font-size: 15px;
+  }
+  .wrap {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 42px 28px 88px;
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    column-gap: 56px;
+  }
+  .side .name {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 650;
+    line-height: 1.3;
+  }
+  .side .en {
+    margin: 2px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .side .role {
+    margin: 12px 0 0;
+    color: #4a4a4a;
+    font-size: 14.5px;
+    line-height: 1.5;
+  }
+  .side ul {
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+    font-size: 14.5px;
+  }
+  .side li { margin: 6px 0; }
+  .side li a { color: var(--text); }
+  .side li a:hover { color: var(--link); }
+    .side svg {
+      width: 14px;
+      height: 14px;
+      margin-right: 6px;
+      vertical-align: -2px;
+      fill: #555;
+    }
+  .main h1 {
+    margin: 0 0 18px;
+    font-size: 34px;
+    font-weight: 650;
+    letter-spacing: 0.01em;
+    line-height: 1.2;
+  }
+  .main p { margin: 0 0 16px; }
+  .main h2 {
+    margin: 38px 0 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--line);
+    font-size: 28px;
+    font-weight: 650;
+    line-height: 1.25;
+  }
+  .work { margin: 18px 0 0; }
+  .work h3 {
+    margin: 0 0 2px;
+    font-size: 16.5px;
+    font-weight: 650;
+    color: #176eaf;
+  }
+  .work p { margin: 0; }
+  .edu {
+    list-style: none;
+    margin: 14px 0 0;
+    padding: 0;
+  }
+  .edu li { margin: 8px 0; }
+  .edu .when {
+    color: var(--muted);
+    display: inline-block;
+    min-width: 6.2em;
+  }
+  .codes {
+    list-style: none;
+    margin: 14px 0 0;
+    padding: 0;
+  }
+  .codes li { margin: 8px 0; }
+  @media (max-width: 760px) {
+    .wrap {
+      grid-template-columns: 1fr;
+      row-gap: 28px;
+      padding: 28px 20px 64px;
+    }
+    .main h1 { font-size: 30px; }
+    .mast-inner { padding: 14px 20px; }
+  }
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="mast-inner">许为浩 / 信息国家研究中心</div>
+</header>
+<div class="wrap">
+  <aside class="side">
+    <p class="name">许为浩</p>
+    <p class="en">Weihao Xu</p>
+    <p class="role">数字集成电路<br>清华大学信息国家研究中心<br>北京</p>
+    <ul>
+      <li><a href="mailto:xuweihao@mail.tsinghua.edu.cn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 2-8 5L4 6h16zm0 12H4V8l8 5 8-5v10z"/></svg>Email</a></li>
+      <li><a href="https://github.com/AllenXu-weihao"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8a9.6 9.6 0 0 1 2.5.34c1.9-1.29 2.74-1.02 2.74-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.86v2.76c0 .26.18.58.69.48A10 10 0 0 0 12 2z"/></svg>GitHub</a></li>
+    </ul>
+  </aside>
+  <main class="main">
+    <h1>许为浩</h1>
+    <p>我在清华大学信息国家研究中心做数字电路，多数时间花在 FPGA 和 RTL 上。近来的题目是信道译码、大规模天线的波束赋形，以及忆阻阵列上的存内计算。</p>
+    <p>在此之前在西安做 FPGA，做过一套指令化的卷积加速器，也接触过 55 纳米上的模拟电路。</p>
+    <p>关心的是同一件事：算法收成定点之后还能不能对上，电路综合完能不能在板上跑起来。</p>
+
+    <h2>工作</h2>
+    <article class="work">
+      <h3>信道译码</h3>
+      <p>LDPC 译码器。写过 RTL，在 FPGA 上做过原型，也做过数字 IC 综合。板上用串口把仿真结果对回去。</p>
+    </article>
+    <article class="work">
+      <h3>波束赋形</h3>
+      <p>上百根天线的定点流水：信道上的矩阵乘、挑选用户和码字，再做成形。矩阵乘也可以改放到忆阻芯片上，挑选仍留在数字侧。</p>
+    </article>
+    <article class="work">
+      <h3>存内计算</h3>
+      <p>把语义通信里的一套卷积编解码映射到忆阻阵列，数字侧负责整理数据和累加。另外参与过一块自研小板，由 FPGA 经 SPI 控制 DAC 和 ADC。</p>
+    </article>
+    <article class="work">
+      <h3>更早一些</h3>
+      <p>指令化的卷积加速器：换网络主要是重写指令，电路不动，在 Zynq 上跑过目标检测。再早做过跳频波形，以及 55 纳米上的带隙基准和 IO。</p>
+    </article>
+
+    <h2>教育</h2>
+    <ul class="edu">
+      <li><span class="when">2024 起</span>西北工业大学，软件工程（在职同等学力，在读）</li>
+      <li><span class="when">2020–2023</span>西北工业大学，微电子科学与工程</li>
+      <li><span class="when">2014–2018</span>西安石油大学，金属材料工程</li>
+    </ul>
+
+    <h2>代码</h2>
+    <ul class="codes">
+      <li><a href="https://github.com/AllenXu-weihao/LDPCjiucuobianma">LDPC 译码</a></li>
+      <li><a href="https://github.com/AllenXu-weihao/BF-V-Xilinx">数字波束赋形</a></li>
+      <li><a href="https://github.com/AllenXu-weihao/upa128-he100-beamforming">忆阻阵列上的波束赋形</a></li>
+      <li><a href="https://github.com/AllenXu-weihao/he100-jscc-rram">存内计算上的语义通信</a></li>
+    </ul>
+  </main>
+</div>
+</body>
+</html>
