@@ -1,0 +1,6 @@
+title: 许为浩
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins: []

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<header class="mast">
+  <div class="mast-inner">
+    <a href="{{ '/' | relative_url }}">许为浩</a>
+    <span class="slash">/</span>
+    <span>知识库</span>
+  </div>
+</header>
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="{{ '/' | relative_url }}">介绍</a>
+    <a href="{{ '/field.html' | relative_url }}">领域与门槛</a>
+    <a href="{{ '/works/beamforming.html' | relative_url }}">波束赋形</a>
+    <a href="{{ '/works/ldpc.html' | relative_url }}">LDPC</a>
+    <a href="{{ '/works/evb.html' | relative_url }}">评估板</a>
+    <a href="{{ '/works/jscc.html' | relative_url }}">语义通信</a>
+    <a href="{{ '/works/wave.html' | relative_url }}">波形</a>
+    <a href="https://github.com/AllenXu-weihao">GitHub</a>
+  </div>
+</nav>
+<main class="page">
+{{ content }}
+</main>
+</body>
+</html>
